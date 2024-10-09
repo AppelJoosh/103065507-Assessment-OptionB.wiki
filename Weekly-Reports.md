@@ -7,3 +7,5 @@
 [Assessment B Task 4.pdf](https://github.com/user-attachments/files/17053333/Assessment.B.Task.4.pdf)
 
 [Assessment B Task 5.pdf](https://github.com/user-attachments/files/17089804/Assessment.B.Task.5.pdf)
+
+[Assessment B Task 6.pdf](https://github.com/user-attachments/files/17302763/Assessment.B.Task.6.pdf)
