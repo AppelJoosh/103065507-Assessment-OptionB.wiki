@@ -1,3 +1,5 @@
+[Project Summary Report.pdf](https://github.com/user-attachments/files/17533901/Project.Summary.Report.pdf)
+
 [Assessment B Task 1.pdf](https://github.com/user-attachments/files/16709933/Assessment.B.Task.1.pdf)
 
 [Assessment B Task 2.pdf](https://github.com/user-attachments/files/16887992/Assessment.B.Task.2.pdf)
